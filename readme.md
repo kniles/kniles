@@ -6,7 +6,7 @@ I'm a **Computer Scientist | Data Scientist | AI/ML Researcher** with a passion 
 - 👀 Computer Scientist specializing in Data Science, AI/ML, and Geospatial Analytics.
 - 🌱 Currently pursuing a Master's in Data Science, expanding my knowledge of machine learning, predictive analytics, and advanced statistical modeling.
 - 💞️ Interested in collaborating on AI/ML research, geospatial intelligence, predictive modeling, and data-driven solutions.
-- 📫 How to reach me: [LinkedIn]([YOUR-LINKEDIN-URL](https://www.linkedin.com/in/kendall-niles/))
+- 📫 How to reach me: https://www.linkedin.com/in/kendall-niles/
 
 
 ---
